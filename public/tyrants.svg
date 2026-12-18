@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+<path fill="#ded1f6" d="M0 0h600v320H0z"/>
+<circle cx="300" cy="147" r="115" fill="#f3e8ff"/>
+<g fill="#fff9ed"><path id="star" d="M108 40l3 10 10 3-10 3-3 10-3-10-10-3 10-3Z"/><use href="#star" x="377" y="12"/><use href="#star" x="305" y="-19"/><use href="#star" x="-54" y="69"/></g>
+<path fill="#c9b5ed" d="M0 201 107 273 175 241 303 311 454 232 492 260 600 189V320H0Z"/>
+<path fill="#af97dc" d="M0 237 112 316 179 286 248 320H0ZM600 224 501 309 452 281 380 320H600Z"/>
+<path fill="#9578ca" d="M0 277 87 320H0ZM600 265 521 320H600Z"/>
+<g id="wing">
+<path fill="#522a87" d="M300 156 168 65 93 107 41 211 110 175 151 206 196 179 240 225 300 202Z"/>
+<path fill="#7744ae" d="M41 211 93 107 168 65Z"/>
+<path fill="#341c62" d="M41 211 168 65 110 175ZM168 65 196 179 151 206Z"/>
+<path fill="#9960cc" d="M168 65 260 131 240 225Z"/>
+<path fill="#7038a6" d="M168 65 240 225 196 179Z"/>
+<path fill="#422078" d="M260 131 300 156 240 225Z"/>
+</g>
+<use href="#wing" transform="translate(600) scale(-1 1)"/>
+<path fill="#301654" d="M260 127 262 96 288 121H312L338 96 340 127 300 262Z"/>
+<path fill="#773dad" d="M260 127 288 121H312L340 127 300 165Z"/>
+<path fill="#55278b" d="M300 262 260 127 300 165Z"/>
+<path fill="#a16ad4" d="M260 127 262 96 288 121Z M312 121 338 96 340 127Z"/>
+<path fill="#ffe7ad" d="M278 135 293 140 290 145ZM322 135 307 140 310 145Z"/>
+</svg>

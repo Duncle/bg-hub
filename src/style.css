@@ -1,0 +1,120 @@
+*{box-sizing:border-box}
+:root{--bg:#fcf8f1;--ink:#252427;--muted:#696669;--line:#dedad4;--surface:#fffdf9;--brand:#ef6041;--highlight:#ffebdb;--active:#2d2b30;--on:#fff;--tool:#ffe6cd}
+.dark{color-scheme:dark;--bg:#19191d;--ink:#faf5eb;--muted:#bebbc3;--line:#45444a;--surface:#242428;--highlight:#44332a;--active:#ffe6ce;--on:#262127;--tool:#382b27}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 'Manrope Variable',sans-serif}
+button,input{font:inherit;color:inherit;min-width:0}
+button,a,summary{touch-action:manipulation}
+button{border:1px solid var(--line);border-radius:13px;background:var(--surface);padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+button:disabled{opacity:.4}
+button[aria-pressed=true],.primary{background:var(--active);color:var(--on);border-color:transparent}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%}
+h1,h2,h3{line-height:1.16;letter-spacing:-.04em;margin:0;font-weight:800}
+h1,h2{font-size:clamp(32px,3.3vw,46px)}
+h2{margin:clamp(34px,4vw,54px) 0 22px}
+h3{font-size:clamp(22px,2.1vw,30px)}
+span,small,p,.back{color:var(--muted)}
+span{display:block;margin-top:5px;font-size:17px}
+.wrap{width:min(1100px,89%);margin:auto}
+header{border-bottom:1px solid var(--line)}
+.bar,.brand,nav,.caption,.tool,.heading,.setup,.line,.actions,.result{display:flex;align-items:center}
+.bar{height:86px;gap:7%}
+.brand{font-size:30px;font-weight:850;letter-spacing:-1.3px;gap:10px;white-space:nowrap}
+.brand img{width:46px}
+nav{height:100%;gap:36px;font-size:17px;font-weight:700}
+nav a{position:relative;color:var(--muted)}
+nav .active{color:var(--ink)}
+nav .active:after{content:'';position:absolute;bottom:-12px;height:4px;left:0;right:0;background:var(--brand);border-radius:3px}
+.theme{border:none;background:none;margin-left:auto;padding:10px}
+.theme svg{width:25px;display:block}
+main.wrap{padding:clamp(30px,3.4vw,50px) 0 60px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:24px}
+.art{border-radius:25px;overflow:hidden}
+.art img{transition:transform .28s}
+.caption{margin:18px 4px 0;justify-content:space-between}
+.arrow{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;flex:none;margin-left:auto;transition:background .2s}
+.arrow:before{content:'';width:9px;height:9px;border:solid currentColor;border-width:2px 2px 0 0;transform:translateX(-2px) rotate(45deg)}
+.tool{background:var(--tool);padding:22px 30px;border-radius:22px;gap:24px}
+.tool img{width:76px}
+.tool .arrow{border-color:currentColor}
+@media(hover:hover){
+  .card:hover img{transform:scale(1.04)}
+  a:hover .arrow{background:var(--ink);color:var(--bg)}
+  nav a:hover,.back:hover,.theme:hover{color:var(--brand)}
+  button:hover{border-color:var(--brand)}
+}
+.back{display:inline-block;margin-bottom:20px;font-weight:700}
+.heading{gap:20px}
+.heading img{width:130px;border-radius:14px}
+.setup,.line{flex-wrap:wrap;gap:8px}
+.setup{margin:28px 0 16px;justify-content:space-between;gap:16px}
+.line strong{margin-right:8px}
+.line button{min-width:44px;padding:8px 13px}
+.notes p,.notes label{display:block;margin:10px 0;font-size:15px}
+.notes input{width:18px;height:18px;vertical-align:middle;accent-color:var(--brand)}
+.sheet{border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:auto;margin-top:20px;--label:30%}
+table{width:100%;table-layout:fixed;border-spacing:0;min-width:calc(250px + var(--count) * 112px);font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:center;position:relative}
+th:first-child{text-align:left;position:sticky;left:0;background:var(--surface);z-index:1;width:var(--label);padding-left:20px}
+small{display:block;font-weight:500;line-height:1.3;margin-top:3px}
+table input{width:100%;max-width:140px;padding:9px 3px;text-align:center;background:var(--bg);border:1px solid var(--line);border-radius:10px;font-weight:700}
+input::placeholder{color:var(--muted);font-weight:500}
+thead input{background:transparent;border-color:transparent;border-bottom-color:var(--line);border-radius:0}
+.sign{position:absolute;top:50%;left:calc(50% - min(45%,70px));transform:translateY(-50%);border:none;background:none;padding:0 6px}
+tfoot td,tfoot th:first-child,.subtotal td,.subtotal th:first-child{background:var(--highlight);font-weight:800}
+tfoot td,tfoot th{border:0;font-size:20px;padding-block:16px}
+.actions{justify-content:space-between;margin-top:22px;gap:8px}
+dialog{background:var(--surface);color:var(--ink);border:0;width:min(440px,93%);border-radius:22px;padding:24px}
+dialog::backdrop{background:#15121d99}
+dialog h3{margin-bottom:20px}
+.result{padding:12px;gap:16px;border-radius:10px}
+.result strong{overflow-wrap:anywhere}
+.result b:last-child{margin-left:auto;white-space:nowrap}
+.winner{background:var(--highlight)}
+@media(max-width:760px){
+  .wrap{width:92%}
+  .bar{gap:5%;height:72px}
+  .brand{font-size:22px;gap:5px}
+  .brand img{width:32px}
+  nav{font-size:14px;gap:14px}
+  .theme{padding:7px}
+  .theme svg{width:21px}
+  .games{gap:14px}
+  .art{border-radius:18px}
+  .caption{margin:12px 0 0}
+  .card .arrow{display:none}
+  .tool{gap:13px;padding:18px}
+  .tool img{width:55px}
+  span{font-size:14px}
+  .heading img{width:84px}
+  .heading{gap:12px}
+  .heading h1{font-size:27px}
+  .line{gap:6px;font-size:14px}
+  .line button{padding:6px 10px;min-width:39px}
+  .setup .line strong{width:100%}
+  .sheet{--label:138px}
+  table{min-width:calc(138px + var(--count) * 87px)}
+  th,td{padding:8px 4px}
+  th:first-child{padding-left:10px;font-size:14px}
+  small{font-size:11px}
+  .actions button{font-size:14px;padding:10px 12px}
+  .sign{left:3px}
+}
+@media(max-width:530px){
+  .games{grid-template-columns:1fr;gap:26px}
+  .card .arrow{display:grid}
+  .arrow{width:36px;height:36px}
+  .art img{height:44vw;object-fit:cover}
+  .tool h3{font-size:19px}
+  .tool span{font-size:13px}
+  .tool{padding:15px 11px}
+}
+@media(max-width:380px){
+  .brand{font-size:19px}
+  nav{font-size:13px;gap:9px}
+  .bar{gap:3%}
+  .theme{padding:4px}
+  .sheet{--label:119px}
+  table{min-width:calc(119px + var(--count) * 84px)}
+}
